@@ -1,1 +1,1 @@
-# [Sources](./Sources.md)
+# [[Sources|sources]]
