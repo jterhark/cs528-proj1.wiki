@@ -3,6 +3,10 @@
 ## Source
 In this [repo](https://github.com/jterhark/cs528-proj1). To view, download and unzip the project. Any assets that I have added to the scene will be in ``Assets/UIC/jterha2``. Scripts are in the ``./Scripts`` folder.
 
+A zip of the entire project (~5GB) is available [here](https://drive.google.com/file/d/1LKxnSrz8qrzS9dKTsEA4HAxRDBg8XuSn/view?usp=sharing) to avoid git LFS if needed.
+
+A zip of the Vive build (~0.6GB) is available [here](https://drive.google.com/file/d/17X8oPm3cXqx2Oo4NoyPSfiXmqhfK8wwC/view?usp=sharing)
+
 ## Vive
 
 ### Running
